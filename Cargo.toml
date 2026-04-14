@@ -12,4 +12,4 @@ opt-level = 3
 [dependencies]
 itertools = "0.10.5"
 macroquad = { version = "0.3.25", default-features = false }
-rand = "0.8.5"
+rand = "0.9.3"
